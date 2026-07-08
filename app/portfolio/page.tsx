@@ -1,7 +1,20 @@
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle2, ExternalLink } from "lucide-react";
 import { Badge } from "@/components/Badge";
 import { PageHeader } from "@/components/PageHeader";
 import { Panel } from "@/components/Panel";
+
+const projectLinks = [
+  {
+    label: "GitHub 源码",
+    value: "github.com/Kyle-kh3/enterprise-ai-transformation-copilot",
+    href: "https://github.com/Kyle-kh3/enterprise-ai-transformation-copilot"
+  },
+  {
+    label: "线上 Demo",
+    value: "enterprise-ai-transformation-copilo.vercel.app",
+    href: "https://enterprise-ai-transformation-copilo.vercel.app"
+  }
+];
 
 const abilities = [
   "企业业务场景理解",
@@ -20,6 +33,36 @@ export default function PortfolioPage() {
         title="作品集展示：企业 AI 转型 POC 工作台"
         description="这个页面专门用于投递岗位时给 HR 和面试官快速理解项目背景、岗位匹配度、技术架构、演示步骤和可复用方法论。"
       />
+
+      <Panel title="作者与项目链接">
+        <div className="grid gap-4 lg:grid-cols-[1fr_2fr]">
+          <div className="rounded-lg bg-brand-50 p-4">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-700">Candidate</p>
+            <p className="mt-2 text-lg font-semibold text-slate-950">Kaihang Deng</p>
+            <p className="mt-1 text-sm text-slate-600">GitHub：Kyle-kh3</p>
+            <p className="mt-3 text-sm leading-6 text-slate-700">
+              本项目由我从 0 到 1 独立设计与开发，用于展示企业 AI 转型顾问岗位所需的业务诊断、POC 搭建和 AI 应用落地能力。
+            </p>
+          </div>
+          <div className="grid gap-3 md:grid-cols-2">
+            {projectLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-lg border border-slate-200 bg-white p-4 transition hover:border-brand-200 hover:bg-brand-50"
+              >
+                <div className="flex items-center justify-between gap-3">
+                  <p className="text-sm font-semibold text-slate-950">{link.label}</p>
+                  <ExternalLink className="h-4 w-4 text-brand-600" />
+                </div>
+                <p className="mt-2 break-all text-sm leading-6 text-slate-600">{link.value}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+      </Panel>
 
       <div className="grid gap-5 xl:grid-cols-2">
         <Panel title="项目背景">
