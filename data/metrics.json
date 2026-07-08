@@ -1,0 +1,26 @@
+{
+  "knowledgeHitRate": 82,
+  "ticketAutoRoutingRate": 68,
+  "responseTimeSaved": 46,
+  "humanInterventionDrop": 31,
+  "ticketTotal": 1260,
+  "aiResolved": 842,
+  "humanIntervention": 318,
+  "avgResponseMinutes": 7.8,
+  "userSatisfaction": 4.3,
+  "monthlySavedHours": 286,
+  "roi": 2.8,
+  "trend": [
+    { "week": "W1", "hitRate": 63, "autoResolved": 38, "satisfaction": 3.7 },
+    { "week": "W2", "hitRate": 70, "autoResolved": 48, "satisfaction": 3.9 },
+    { "week": "W3", "hitRate": 78, "autoResolved": 57, "satisfaction": 4.1 },
+    { "week": "W4", "hitRate": 82, "autoResolved": 67, "satisfaction": 4.3 }
+  ],
+  "categories": [
+    { "name": "客服", "count": 360 },
+    { "name": "技术支持", "count": 290 },
+    { "name": "财务", "count": 210 },
+    { "name": "HR", "count": 180 },
+    { "name": "销售", "count": 220 }
+  ]
+}

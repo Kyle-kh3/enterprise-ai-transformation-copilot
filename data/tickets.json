@@ -1,0 +1,35 @@
+[
+  {
+    "id": "T-1001",
+    "title": "API 调用失败",
+    "description": "客户反馈 API 调用失败，怀疑是权限配置问题，要求今天内解决。",
+    "category": "技术支持",
+    "priority": "高",
+    "assigneeRole": "技术支持工程师",
+    "status": "处理中",
+    "needsEscalation": true,
+    "createdAt": "2026-07-01T10:20:00.000Z"
+  },
+  {
+    "id": "T-1002",
+    "title": "差旅报销材料咨询",
+    "description": "员工询问上海出差住宿费报销需要哪些材料。",
+    "category": "财务",
+    "priority": "中",
+    "assigneeRole": "财务共享服务专员",
+    "status": "已解决",
+    "needsEscalation": false,
+    "createdAt": "2026-07-02T02:30:00.000Z"
+  },
+  {
+    "id": "T-1003",
+    "title": "销售私有化部署回复",
+    "description": "销售同学需要向制造业客户解释产品是否支持私有化部署。",
+    "category": "销售",
+    "priority": "中",
+    "assigneeRole": "解决方案顾问",
+    "status": "待人工确认",
+    "needsEscalation": false,
+    "createdAt": "2026-07-03T07:10:00.000Z"
+  }
+]
